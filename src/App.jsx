@@ -1,5 +1,5 @@
 import React from 'react';
-import FluidRipples from './fluid-ripples/fluid-ripples';
+import FluidRipples from './src/fluid-ripples/fluid-ripples';
 import './style.css';
 
 export default function App() {
